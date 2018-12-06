@@ -1,4 +1,3 @@
-# Interne Klassenmodellierung
 ## Kalender:
 * Einem Kalender ist genau eine DVP zugeordnet.
 * Es kann ein Kalender für n Kalendereinträge existieren. 
