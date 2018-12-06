@@ -6,5 +6,5 @@
 
 ## Kalendereintrag:
 * Es können n Kalendereinträge für einen Kalender existieren.
-* Einem Kalendereintrag sind beliebig viele DVPs zugeordnet.
+* Einem Kalendereintrag ist eine DVP zugeordnet.
 * Einem Kalendereintrag ist mindestens eine AsI mit der Berechtigung den Kalender zu bearbeiten zugeordnet.
