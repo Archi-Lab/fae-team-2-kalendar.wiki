@@ -14,7 +14,7 @@
 | GET    | /k/{k-id}                              | Rufe Kalender 'k-id' ab                        |
 | PUT    | /k/{k-id}                              | Aktualisiere Kalender 'k-id'                   |
 | DELETE | /k/{k-id}                              | Entferne Kalender 'k-id' aus Datenbank         |
-| POST   | /ke                                    | Lege einen Kalendereintrag an                  |
-| GET    | /ke/{ke-id}                            | Rufe Kalendereintrag 'ke-id' ab                |
-| PUT    | /ke/{ke-id}                            | Aktualisiere Kalendereintrag 'ke-id'           |
-| DELETE | /ke/{ke-id}                            | Entferne Kalendereintrag 'ke-id' aus Datenbank |
+| POST   | /k/{k-id}/ke                           | Lege einen Kalendereintrag an                  |
+| GET    | /k/{k-id}/ke/{ke-id}                   | Rufe Kalendereintrag 'ke-id' ab                |
+| PUT    | /k/{k-id}/ke/{ke-id}                   | Aktualisiere Kalendereintrag 'ke-id'           |
+| DELETE | /k/{k-id}/ke/{ke-id}                   | Entferne Kalendereintrag 'ke-id' aus Datenbank |
