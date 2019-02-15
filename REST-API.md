@@ -18,3 +18,11 @@
 | GET    | /k/{k-id}/ke/{ke-id}                   | Rufe Kalendereintrag 'ke-id' ab                |
 | PUT    | /k/{k-id}/ke/{ke-id}                   | Aktualisiere Kalendereintrag 'ke-id'           |
 | DELETE | /k/{k-id}/ke/{ke-id}                   | Entferne Kalendereintrag 'ke-id' aus Datenbank |
+
+### Beispiel Rest Body für POST und PUT eines Kalenders
+
+TODO
+
+### Beispiel Rest Body für POST und PUT eines Kalendereintrags
+
+TODO
