@@ -13,7 +13,7 @@ Event informiert über geänderte Daten zu einer DVP, wird für die Zuordnung DV
     {
       "payload": {
         "id": "79c843f6-0e22-44fd-91dd-4d7a2736ed6e",
-        "version": null,
+        "version": 0,
         "kalendereintragListe": [
         {
           "id": "d97ea399-d87f-4e3a-9201-2d6ba42baaf6",
