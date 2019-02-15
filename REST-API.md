@@ -35,4 +35,20 @@
 
 ### Beispiel Rest Body für POST und PUT eines Kalendereintrags
 
-TODO
+    {
+        "datum": {
+            "datum": "2019-03-10T09:20:00.000+0000"
+        },
+        "adresse": {
+            "strasse": "Musterstrasse",
+            "hausnummer": "11",
+            "ort": "Musterhausen",
+            "plz": "51674"
+        },
+        "titel": {
+            "titel": "Zahnarzt"
+        },
+        "beschreibung": {
+            "beschreibung": "Ein neues Gebiss wird benötigt."
+        }
+    }
