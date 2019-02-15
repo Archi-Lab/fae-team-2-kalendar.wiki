@@ -62,3 +62,5 @@ Ein generischer Consumer von [REWE](https://github.com/rewe-digital/integration-
   * erstellt wird: _dvp-created_
   * updated wird: _dvp-updated_
   * gelöscht wird: _dvp-deleted_
+
+Die übernommenen Klassen von REWE sind im Code im Ordner infrastructure._eventing_ zu finden. 
