@@ -21,7 +21,17 @@
 
 ### Beispiel Rest Body für POST und PUT eines Kalenders
 
-TODO
+    {
+        "name": {
+            "name": "Arzttermine"
+        },
+        "dvp": {
+            "id": "19b3b738-cc1c-4765-8914-b4408b85b6ce"
+        },
+        "zeitzone": {
+            "zeitzone": "CET"
+        }
+    }
 
 ### Beispiel Rest Body für POST und PUT eines Kalendereintrags
 
