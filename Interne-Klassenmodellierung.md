@@ -4,6 +4,6 @@
 * Kalender - @Entity
   * Name - @Embeddable (used as @Embedded)
   * Zeitzone - @Embeddable (used as @Embedded)
-* DVP - @Entity
+* Dementiell Veränderte Person - @Entity
   * Nachname - @Embeddable (used as @Embedded)
   * Vorname - @Embeddable (used as @Embedded)
