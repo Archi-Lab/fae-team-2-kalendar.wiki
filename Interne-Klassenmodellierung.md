@@ -2,8 +2,8 @@
 
 ### Building Blocks in Klassen umgesetzt:
 * Kalender - @Entity
-* * Name - @Embeddable (used as @Embedded)
-* * Zeitzone - @Embeddable (used as @Embedded)
+  * Name - @Embeddable (used as @Embedded)
+  * Zeitzone - @Embeddable (used as @Embedded)
 * DVP - @Entity
-* * Nachname - @Embeddable (used as @Embedded)
-* * Vorname - @Embeddable (used as @Embedded)
+  * Nachname - @Embeddable (used as @Embedded)
+  * Vorname - @Embeddable (used as @Embedded)
