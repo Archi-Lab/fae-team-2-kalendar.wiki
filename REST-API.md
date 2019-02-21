@@ -4,7 +4,7 @@
 
 ### Hypermedia Status Diagramm (Kalender)
 
-![REST_kalender_v01](https://github.com/Archi-Lab/fae-team-2-kalendar/wiki/resources/REST_kalender_v02.png)
+![REST_kalender_v01](https://github.com/Archi-Lab/fae-team-2-kalendar/wiki/resources/REST_kalender_v03.png)
 
 ### REST API Method Call Tabelle
 
