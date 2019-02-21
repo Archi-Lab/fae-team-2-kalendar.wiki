@@ -10,6 +10,7 @@
 
 | Method | URI                                    | Action                                         |
 |--------|----------------------------------------|------------------------------------------------|
+| GET    | /k/?dvpid={dvp-id}                     | Rufe Kalender der DVP mit dvp-id ab            |
 | POST   | /k                                     | Lege einen Kalender an                         |
 | GET    | /k/{k-id}                              | Rufe Kalender 'k-id' ab                        |
 | PUT    | /k/{k-id}                              | Aktualisiere Kalender 'k-id'                   |
