@@ -1,4 +1,4 @@
-1.![Klassenmodell](https://github.com/Archi-Lab/fae-team-2-kalendar/wiki/resources/kalendermodel2.png)
+![Klassenmodell](https://github.com/Archi-Lab/fae-team-2-kalendar/wiki/resources/kalendermodel2.png)
 
 ### Building Blocks in Klassen umgesetzt:
 * Kalender - @Entity
