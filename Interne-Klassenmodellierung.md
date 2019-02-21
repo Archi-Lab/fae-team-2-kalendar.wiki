@@ -7,3 +7,9 @@
 * Dementiell Veränderte Person - @Entity
   * Nachname - @Embeddable (used as @Embedded)
   * Vorname - @Embeddable (used as @Embedded)
+* Kalendereintrage - @Entity
+  * Beschreibung
+  * Adresse
+  * Datum
+  * Titel
+
