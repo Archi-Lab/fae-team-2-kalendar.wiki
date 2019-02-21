@@ -10,7 +10,7 @@
 
 | Method | URI                                    | Action                                         |
 |--------|----------------------------------------|------------------------------------------------|
-| GET    | /k                                     | ???                                            |
+| GET    | /k                                     | Wird Blockiert - Es können nur Kalender zu einer bestimmten DVP 'dvp-id' abgerufen werden |
 | GET    | /k/?dvpid={dvp-id}                     | Rufe Kalender der DVP mit dvp-id ab            |
 | POST   | /k                                     | Lege einen Kalender an                         |
 | GET    | /k/{k-id}                              | Rufe Kalender 'k-id' ab                        |
